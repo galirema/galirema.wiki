@@ -5,5 +5,10 @@ Esta wiki esta unida al repositorio __galirema__, su objetivo es recoger las ano
 ## Indice Galirema Wiki
 
 1. [[Fuentes Oficiales | FuentesOficialGalirema]]
+1. [[DOG | DiarioOficialGalicia]]
+1. [[Pesca de Galicia | PescaDeGalicia]]
+1. [[INTECMAR | InstitutoTecnologicoMedioMariño]]
+1. [[SIGREMAR | SigRecursosMariños]]
+
 
 
