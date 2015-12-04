@@ -4,5 +4,6 @@ Esta wiki esta unida al repositorio __galirema__, su objetivo es recoger las ano
 
 ## Indice Galirema Wiki
 
-* [[Fuentes Oficiales | FuentesOficialGalirema]]
+1. [[Fuentes Oficiales | FuentesOficialGalirema]]
+
 
