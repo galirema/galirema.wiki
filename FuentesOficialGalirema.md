@@ -8,6 +8,8 @@
     + __Recurso__: Son las fuentes que nos aportan información del recurso
     + __Resultados__: Son las fuentes de datos que nos dan información de los resultados de la explotación del recurso y que podremos relacionar con el modelo de gestión.
 
+### Listado de fuentes oficiales
+
 |Fuentes|Planificación|Recurso|Resultados|
 |:------|:-----------:|:-----:|:--------:|
 DOG|Si|Si|no
