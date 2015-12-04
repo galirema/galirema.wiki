@@ -7,3 +7,10 @@
     + __Planificación__: Estas fuentes contienen datos sobre la planificación anual del proceso de explotación.
     + __Recurso__: Son las fuentes que nos aportan información del recurso
     + __Resultados__: Son las fuentes de datos que nos dan información de los resultados de la explotación del recurso y que podremos relacionar con el modelo de gestión.
+
+|Fuentes|planificación|Recurso|Resultados|
+|:------|:-----------:|:-----:|:--------:|
+DOG|Si|Si|no
+Pesca de Galicia|Si|Si|Si
+INTECMAR|no|Si|no
+Sigremar|no|Si|no
