@@ -1,6 +1,6 @@
-# Galirema Wiki
+### Galirema Wiki
 
-## Fuentes de datos oficiales
+# Fuentes de datos oficiales
 
 * Agrupamos las fuentes de datos en función del momento del proceso de aprovechamiento del recurso. 
 * Distinguimos en los siguientes momentos:
