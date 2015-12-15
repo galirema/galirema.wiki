@@ -19,9 +19,10 @@
 * El Plan general de explotación marisquera recoge todos los planes de explotación anuales aprobados para las distintas zonas y especies. 
 
 * Los distintos planes anuales no han sido publicados en el mismo formato a lo largo del tiempo (pdf imagen, pdf texto, html) o la misma cantidad de información, por lo que exigen distintos tipos de tratamiento. Podemos distinguir los siguientes periodos:
-    * PDF Imagen (1992 - 1994)
+    * PDF Imagen en varios archivos (1992 - 1994)
     * HTML (1995 - 2002)
-    * HTML PDF fraccionado (2003 - 2007)
+    * HTML, PDF fraccionado (2003 - 2007)
+    * HTML, PDF (2008 - 2015)
 
 
 ## Recurso
