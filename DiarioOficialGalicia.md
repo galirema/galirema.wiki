@@ -18,6 +18,12 @@
 
 * El Plan general de explotación marisquera recoge todos los planes de explotación anuales aprobados para las distintas zonas y especies. 
 
+* Los distintos planes anuales no han sido publicados en el mismo formato a lo largo del tiempo (pdf imagen, pdf texto, html) o la misma cantidad de información, por lo que exigen distintos tipos de tratamiento. Podemos distinguir los siguientes periodos:
+    * PDF Imagen (1992 - 1994)
+    * HTML (1995 - 2002)
+    * HTML PDF fraccionado (2003 - 2007)
+
+
 ## Recurso
 
 * El DOG también recoge una serie de normas que ayudan a definir ciertas características que debe tener el recurso sometido a aprovechamiento para que sea sostenible.
