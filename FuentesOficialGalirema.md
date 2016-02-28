@@ -1,6 +1,7 @@
 ### Galirema Wiki
 
-# Fuentes de datos oficiales
+Fuentes de datos oficiales
+------
 
 * Agrupamos las fuentes de datos en función del momento del proceso de aprovechamiento del recurso. 
 * Distinguimos en los siguientes momentos:
@@ -8,7 +9,8 @@
     + __Recurso__: Son las fuentes que nos aportan información del recurso
     + __Resultados__: Son las fuentes de datos que nos dan información de los resultados de la explotación del recurso y que podremos relacionar con el modelo de gestión.
 
-### Listado de fuentes oficiales
+Listado de fuentes oficiales
+-----
 
 |Fuentes|Planificación|Recurso|Resultados|
 |:------|:-----------:|:-----:|:--------:|
