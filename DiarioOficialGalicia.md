@@ -21,8 +21,8 @@
 * Los distintos planes anuales no han sido publicados en el mismo formato a lo largo del tiempo (pdf imagen, pdf texto, html) o la misma cantidad de información, por lo que exigen distintos tipos de tratamiento. Podemos distinguir los siguientes periodos:
     * __PDF__ Imagen en varios archivos (1992 - 1994)
     * __HTML__ (1995 - 2002)
-    * __HTML__, __PDF__ fraccionado (2003 - 2007)
-    * __HTML__, __PDF__ (2008 - 2016)
+    * __HTML__, __PDF__ texto fraccionado (2003 - 2007)
+    * __HTML__, __PDF__ texto (2008 - 2016)
 
 
 ## Recurso
