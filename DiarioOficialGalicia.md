@@ -22,7 +22,7 @@
     * PDF Imagen en varios archivos (1992 - 1994)
     * HTML (1995 - 2002)
     * HTML, PDF fraccionado (2003 - 2007)
-    * HTML, PDF (2008 - 2015)
+    * HTML, PDF (2008 - 2016)
 
 
 ## Recurso
