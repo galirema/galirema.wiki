@@ -14,7 +14,7 @@
 
 * Las normas de explotación que se publican anualmente en el __DOG__  en el __Plan General de Explotación Marisquera__ con el rango jurídico de Orden a final de cada año para ser ejecutado en el año siguiente.
 
-* [Planes generales publicados](https://github.com/galirema/galirema/blob/master/indicePlanesPublicados-ES.md)
+* [Planes generales publicados](https://github.com/galirema/galirema/blob/master/indicePlanesPublicados-ES.md) hasta la fecha en el DOG.
 
 * El Plan general de explotación marisquera recoge todos los planes de explotación anuales aprobados para las distintas zonas y especies. 
 
