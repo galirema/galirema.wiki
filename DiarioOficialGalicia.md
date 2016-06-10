@@ -32,6 +32,6 @@
     * Tallas mínimas para ser comercializado.:  
 [ORDEN de 27 de julio de 2012 por la que se regulan los tamaños mínimos de diversos productos pesqueros](http://galiciamarinheira.drupalgardens.com/content/orden-de-27-de-julio-de-2012-por-la-que-se-regulan-los-tama%C3%B1os-m%C3%ADnimos-de-diversos-productos)
 
-    * Definición delas zonas de explotación para su monitorización sanitaria.
+    * Definición de las zonas de explotación para su monitorización sanitaria.
 
     + Autorizaciones personales y de embarcaciones para llevar a cabo la actividad pesquera.
