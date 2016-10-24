@@ -9,7 +9,7 @@
 ## Mapa de la web
 
 * Los items __públicos__ estan en negrita.
-* En ítalica estan los items que tienen información pública y también zonas de acceso bajo identificación no pública.
+* En _ítalica_ estan los items que tienen información pública y también zonas de acceso bajo identificación no pública.
 
 + [Inicio](http://www.pescadegalicia.gal/) 
 	+ __Presentación__
