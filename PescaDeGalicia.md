@@ -4,7 +4,7 @@
 
 # Pesca de Galicia
 
-* Es una web de la administración pesquera de Galicia para poner "_ferramentas para facilitar a realización das súas xestións, e habilitar, pola súa vez, un sistema de recollida de información co que ofrecer as estatísticas en primeira venda dos produtos pesqueiros e outra información de interese para o propio sector_"
+* Es una web de la administración pesquera de Galicia para poner "_ferramentas para facilitar a realización das súas xestións, e habilitar, pola súa vez, un sistema de recollida de información co que ofrecer as estatísticas en primeira venda dos produtos pesqueiros e outra información de interese para o propio sector_", como ella explica en su presentación.
 
 ## Mapa de la web
 
