@@ -22,7 +22,7 @@
     * __PDF__ Imagen en varios archivos (1992 - 1994)
     * __HTML__ (1995 - 2002)
     * __HTML__, __PDF__ texto fraccionado (2003 - 2007)
-    * __HTML__, __PDF__ texto (2008 - 2016)
+    * __HTML__, __PDF__ texto (2008 - 2017)
 
 
 ## Recurso
