@@ -6,9 +6,11 @@ Estos tipos de planes son los siguientes:
     * Zonas de libre marisqueo
     * Percebe
     * Equinodermos
-    * Solenidos
-    * Peneiras
+    * Solénidos 
+    * Peneiras (oreja de mar)
     * Algas
-    * Anemonas
+    * Anémonas
     * Poliquetos
+
+
 
