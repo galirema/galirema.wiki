@@ -9,7 +9,7 @@ Esta wiki esta unida al repositorio __galirema__, su objetivo es recoger las ano
 1. [[Pesca de Galicia | PescaDeGalicia]]
 1. [[INTECMAR | InstitutoTecnologicoMedioMariño]]
 1. [[SIGREMAR | SigRecursosMariños]]
-1. [[Repositorio Galirema]]
+1. [[Repositorio de Galirema | RepositorioGalirema]]
 
 
 
