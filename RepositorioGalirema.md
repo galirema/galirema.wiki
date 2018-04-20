@@ -2,7 +2,7 @@
 
 ## Estructura de los Datos
 
-* __"tipo de Plan"__ : En este campo de indica el tipo de plan de explotación es un campo de texto _CHAR(4)_
+* __"tipo de Plan"__ : En este campo de indica el tipo de plan de explotación es un campo de texto _CHAR(4)_. [[Tipo de Plan | TipodePlan]]
 
 * __"entidad promotora"__
 * __"individual/conjunto"__
