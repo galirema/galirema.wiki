@@ -3,14 +3,14 @@
 * La normativa creadora de los planes de gestión diferencia varios tipos de planes de explotación que pueden presentar las distintas entidades para gestionar el aprovechamiento de las especies con interés comercial.
 Estos tipos de planes son los siguientes:
     * [[Autorizaciones|TipodePlan#autorizaciones]]
-    * Zonas de libre marisqueo
-    * Percebe
-    * Equinodermos
-    * Solénidos 
-    * Peneiras (oreja de mar)
-    * Algas
-    * Anémonas
-    * Poliquetos
+    * [[Zonas de libre marisqueo|TipodePlan#zonas-de-libre-marisqueo]]
+    * [[Percebe|TipodePlan#percebe]]
+    * [[Equinodermos|TipodePlan#equinodermos]]
+    * [[Solénidos|TipodePlan#sol%C3%A9nidos]]
+    * [[Peneiras (oreja de mar)|TipodePlan#peneiras-oreja-de-mar]]
+    * [[Algas|TipodePlan#algas]]
+    * [[Anémonas|TipodePlan#an%C3%A9monas]]
+    * [[Poliquetos|TipodePlan#poliquetos]]
 
 ## Autorizaciones
 
