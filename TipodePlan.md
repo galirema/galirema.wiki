@@ -32,6 +32,9 @@ Estos tipos de planes son los siguientes:
 
 ## Percebe
 
+* La extracción de percebes (___Pollicipes pollicipes___) solo se puede realizar dentro de planes de Explotación tanto en autorizaciones administrativas como en zonas de Libre marisqueo.
+* La extracción de esta especie es una actividad del marisqueo tradicional en la costa abierta al océano atlántico. 
+
 ## Equinodermos
 
 
