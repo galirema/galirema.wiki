@@ -37,6 +37,10 @@ Estos tipos de planes son los siguientes:
 
 ## Equinodermos
 
+* La extracción de equinodermos es la primera vez que se regula en Galicia.
+* Inicialmente los planes de explotación son para la especie ___Paracentrotus lividus___ (Ourizao).
+* Posteriormente también algunas entidades también incluyyen la holoturia (___Holoturia forskali___).
+
 
 ## Solénidos 
 
