@@ -12,6 +12,8 @@ Estos tipos de planes son los siguientes:
     * [[Anémonas|TipodePlan#an%C3%A9monas]]
     * [[Poliquetos|TipodePlan#poliquetos]]
 
+* El código del tipo de plan tiene 4 caracteres alfanumérico, sigue el orden de los cuadros incluidos en la normativa, a partir del Plan General de Explotación Marisquera para el año 2008,  (A, B, C, D, E, F, G, H, I, J, K,), los tres caracteres siguientes identifican al tipo de plan (AUT, ESP, LBM, PER, CRU, EQD, SOL, PEN, ALG, ANE, POL,)   
+
 ## Autorizaciones
 
 * El código de este tipo de plan es: __AAUT__
@@ -32,6 +34,9 @@ Estos tipos de planes son los siguientes:
 
 ## Plan especificos:
 
+* Hasta el Plan General de Explotación Marisquera de 2016 la normativa se publica mediante una única Orden. 
+* La normativa publicada en diciembre de 2016 para el año 2017 se hace mediante dos Ordenes, una __«aprueba el Plan general de explotación marisquera para el año 2017»__ y la segunda orden __«aprueban los planes de gestión para recursos específicos en Galicia para el año 2017»__. 
+
 ## Percebe
 
 * El código de este tipo de plan es: __DPER__
@@ -49,6 +54,8 @@ Estos tipos de planes son los siguientes:
 ## Solénidos 
 
 * El código de este tipo de plan es: __GSOL__
+* Las especies de bivalvos solénidos se capturaban en el marisqueo tradicional como especies acompañantes y así sucedió en las primeros años que se publicó el Plan General de Explotación Marisquera. 
+* A partir del Plan General de Explotación Marisquera del año 1995 empiezan aparecer como especie principal (objetivo de la captura) con un artículo concreto en la normativa.
 
 ## Peneiras (oreja de mar)
 
