@@ -23,6 +23,8 @@ Estos tipos de planes son los siguientes:
 * La normativa de explotación reconoce las autorizaciones a las distintas entidades sectoriales y recoge en este apartado las normas de propuesta por ella para cada autorización.
 * La mayor parte del territorio ocupado por las autorizaciones esta en el horizonte intermareal (sometido al efecto de las mareas.)
 
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
 ## Zonas de Libre marisqueo
 
 * El código de este tipo de plan es: __BESP__
@@ -31,17 +33,26 @@ Estos tipos de planes son los siguientes:
 * Las entidades de la Ría de Vigo en 1992 tienen una organización que integra a las cofradías existentes en la ría para el _«marisqueo a flote»_ y que en ese momento tiene el reconocimiento como Organización de Productores Pesqueros (OPP-38) y que asume la presentación de los planes de explotación para las zonas de libre marisqueo de la ría de Vigo.
 * En el resto de las rías se forman alianzas mas reducidas para zonas compartidas, o como sucede en la ría de Arousa los bancos submareales a los que acuden a trabajar mariscadores de los distintos puertos son gestionados por la administración pesquera. Las normas de estas zonas se daban en resoluciones de la propia «_Conselleria de Pesca e Asuntos Maritimos_». Estas zonas son _«Lombos do Ulla, Bohido, Cabio»_.
 
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
+
 
 ## Plan especificos:
 
 * Hasta el Plan General de Explotación Marisquera de 2016 la normativa se publica mediante una única Orden. 
 * La normativa publicada en diciembre de 2016 para el año 2017 se hace mediante dos Ordenes, una __«aprueba el Plan general de explotación marisquera para el año 2017»__ y la segunda orden __«aprueban los planes de gestión para recursos específicos en Galicia para el año 2017»__. 
 
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
+
 ## Percebe
 
 * El código de este tipo de plan es: __DPER__
 * La extracción de percebes (___Pollicipes pollicipes___) solo se puede realizar dentro de planes de Explotación tanto en autorizaciones administrativas como en zonas de Libre marisqueo.
 * La extracción de esta especie es una actividad del marisqueo tradicional en la costa abierta al océano atlántico. 
+
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
 
 ## Equinodermos
 
@@ -50,6 +61,8 @@ Estos tipos de planes son los siguientes:
 * Inicialmente los planes de explotación son para la especie ___Paracentrotus lividus___ (Ourizao).
 * Posteriormente también algunas entidades también incluyyen la holoturia (___Holoturia forskali___).
 
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
 
 ## Solénidos 
 
@@ -57,21 +70,36 @@ Estos tipos de planes son los siguientes:
 * Las especies de bivalvos solénidos se capturaban en el marisqueo tradicional como especies acompañantes y así sucedió en las primeros años que se publicó el Plan General de Explotación Marisquera. 
 * A partir del Plan General de Explotación Marisquera del año 1995 empiezan aparecer como especie principal (objetivo de la captura) con un artículo concreto en la normativa.
 
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
+
 ## Peneiras (oreja de mar)
 
 * El código de este tipo de plan es: __HPEN__
+
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
 
 ## Algas
 
 * El código de este tipo de plan es: __IALG__
 
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
+
 ## Anémonas
 
 * El código de este tipo de plan es: __JANE__
 
+[[Volver inicio|TipodePlan#tipo-de-plan]]
+
+
 ## Poliquetos
 
 * El código de este tipo de plan es: __KPOL__
+
+
+[[Volver inicio|TipodePlan#tipo-de-plan]]
 
 
 
