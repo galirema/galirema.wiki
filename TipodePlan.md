@@ -69,6 +69,7 @@ Estos tipos de planes son los siguientes:
 * El código de este tipo de plan es: __GSOL__
 * Las especies de bivalvos solénidos se capturaban en el marisqueo tradicional como especies acompañantes y así sucedió en las primeros años que se publicó el Plan General de Explotación Marisquera. 
 * A partir del Plan General de Explotación Marisquera del año 1995 empiezan aparecer como especie principal (objetivo de la captura) con un artículo concreto en la normativa.
+* Los mariscos que son objetivo de captura en estos planes son: navalla, longueirón, longueirón vello, 
 
 [[Volver inicio|TipodePlan#tipo-de-plan]]
 
@@ -76,6 +77,9 @@ Estos tipos de planes son los siguientes:
 ## Peneiras (oreja de mar)
 
 * El código de este tipo de plan es: __HPEN__
+* La oreja de mar (_peneira_) comienza a ser incluida en el __Plan General__ a partir de la normativa del año 2003.
+* La captura de esta especie con fines económicos se inicia a finales de la [década de los 90](https://goo.gl/Xogvtq), pero no fué incluida en la normativa hasta el plan del año 2003.
+ 
 
 [[Volver inicio|TipodePlan#tipo-de-plan]]
 
