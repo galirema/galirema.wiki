@@ -77,8 +77,9 @@ Estos tipos de planes son los siguientes:
 ## Peneiras (oreja de mar)
 
 * El código de este tipo de plan es: __HPEN__
-* La oreja de mar (_peneira_) comienza a ser incluida en el __Plan General__ a partir de la normativa del año 2003.
-* La captura de esta especie con fines económicos se inicia a finales de la [década de los 90](https://goo.gl/Xogvtq), pero no fué incluida en la normativa hasta el plan del año 2003.
+* La oreja de mar (_peneira_) comienza a ser incluida en el __Plan General__ a partir de la normativa del año 1995.
+* La captura de esta especie con fines económicos se inicia a finales de la [década de los 90](https://goo.gl/Xogvtq), pero no fué incluida en la normativa hasta el plan del año 1995 hasta 1997, para volver ser incluida de ya una forma continuada desde 2003.
+* En el periodo comprendido entre 1996 a 1999 también se incluyen en el Plan General Marisquera de Galicia planes para caracolas, después del año 2000 ya no se presentan mas planes anuales para esta especie.
  
 
 [[Volver inicio|TipodePlan#tipo-de-plan]]
