@@ -87,6 +87,8 @@ Estos tipos de planes son los siguientes:
 ## Algas
 
 * El código de este tipo de plan es: __IALG__
+* El primer plan anual de algas aprobado es en el año 1993 presentado por la Compañía Española de Algas Marinas, S.A._ 
+
 
 [[Volver inicio|TipodePlan#tipo-de-plan]]
 
