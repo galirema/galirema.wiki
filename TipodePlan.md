@@ -106,6 +106,9 @@ Estos tipos de planes son los siguientes:
 ## Poliquetos
 
 * El código de este tipo de plan es: __KPOL__
+* Los planes anuales de poliquetos no se integran en la planificación anual hasta el año 2017 cuando se desdobla la planificación en dos ordenes distintas la que aprueba el _Plan General General_ y la orden que aprueba _los planes de gestión para recursos específicos_.
+* La primera normativa para la explotación de estas especies se publicó en [1998](http://www.xunta.gal/dog/Publicados/1998/19980218/Anuncio10186_gl.html). A partir de [2006](http://www.xunta.gal/dog/Publicados/2006/20060426/AnuncioA60E_gl.html) se inicia la publicación de planes anuales siguiendo la misma metodología que los planes incluidos en el Plan General.
+* De 2006 a 2012 los planes de poliquetos tienen vigencia de marzo que se publica la orden hasta diciembre. De 2013 en adelante la vigencia es de todo el año.
 
 
 [[Volver inicio|TipodePlan#tipo-de-plan]]
