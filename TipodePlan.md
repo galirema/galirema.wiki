@@ -89,6 +89,7 @@ Estos tipos de planes son los siguientes:
 
 * El código de este tipo de plan es: __IALG__
 * El primer plan anual de algas aprobado es en el año 1993 presentado por la Compañía Española de Algas Marinas, S.A._ 
+* Los primeros años solo presentan planes anuales empresas para toda la costa de Galicia, solo cuando las cofradías de pescadores presentan planes solo para sus áreas de influencia.
 
 
 [[Volver inicio|TipodePlan#tipo-de-plan]]
@@ -97,6 +98,7 @@ Estos tipos de planes son los siguientes:
 ## Anémonas
 
 * El código de este tipo de plan es: __JANE__
+* El Plan General de Explotación Marisquera de Galicia que incluye planes de esta especie es el del año 2013
 
 [[Volver inicio|TipodePlan#tipo-de-plan]]
 
