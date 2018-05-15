@@ -4,7 +4,7 @@
 
 * __"tipo de Plan"__ : En este campo de indica el tipo de plan de explotación es un campo de texto _CHAR(4)_. [[Tipo de Plan | TipodePlan]]
 
-* __"entidad promotora"__
+* __"entidad promotora"__ : Entidad o entidades que proponen el plan, es un campo de texto (_CHAR(100)_) [[Entidad promotora | EntidadPromotora]]
 * __"individual/conjunto"__
 * __"modalidad de captura"__
 * __"especies objetivo del Plan"__
