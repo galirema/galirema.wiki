@@ -8,3 +8,8 @@
 
 * La solución adoptada pretende que el que utilice los datos pueda reconocerlos fácilmente si los compara con los textos legales de los que han sido recogidos.
 * Para un mejor reconocimiento se ha utilizado un formato concreto, así, cuando la entidad es una cofradía de pescadores se inicia el nombre con las letras _«C.P.»_, _«A.M.»_ si es una asociación de mariscadores, en el caso de las empresas termina con _«S.L.»_ o con_«S.C.G.»_ para las cooperativas.
+* Se ha omitido la denominación oficial de las cofradías de pescadores por uno mas corto que se refiere al puerto en el que tienen la base, esta denominación simplificada es como la recoge la orden que aprueban los planes anuales de explotación. 
+
+### Ejemplos
+
+* Campo con una sola entidad y Asociación de Mariscadores:  «___A.M. Fonte Santa Helena-Baldaio__»
