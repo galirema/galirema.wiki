@@ -12,4 +12,7 @@
 
 ### Ejemplos
 
-* Campo con una sola entidad y Asociación de Mariscadores:  «___A.M. Fonte Santa Helena-Baldaio__»
+1. Campo con una sola entidad: 
+    1. Asociación de Mariscadores:  «___A.M. Fonte Santa Helena-Baldaio___»
+    1. Cofradía de pescadores: «___C.P. Pontedeume___»
+1. 
