@@ -27,5 +27,5 @@
 
 ### Anotaciones
 
-* Para conseguir una estandarización de las listas de datos se ha optado por el formato CSV (datos separados por comas), por lo que la esta coma no tiene el sentido gramatical al que estamos acostumbrados. En el caso de de las empresas y las cooperativas las reconocemos con una terminación que incluye una coma que no separa datos  ___«, S.L.»___ y ___«, S.C.G.»___.  
+* Para conseguir una estandarización de las listas de datos se ha optado por el formato CSV (datos separados por comas), por lo que la esta coma no tiene el sentido gramatical al que estamos acostumbrados. En el caso de de las empresas y las cooperativas las reconocemos con una terminación que incluye una coma que no separa datos  ___«, S.L.»___ y ___«, S.C.G.»___
 
