@@ -15,4 +15,13 @@
 1. Campo con una sola entidad: 
     1. Asociación de Mariscadores:  «___A.M. Fonte Santa Helena-Baldaio___»
     1. Cofradía de pescadores: «___C.P. Pontedeume___»
-1. 
+    1. Empresa: «___Conservas Mar de Ardora, S.L.___» 
+    1. Cooperativa: «___Ria de Arousa, S.C.G.___»
+1. Campo de planes promovidos por varias entidades:
+    1. Las entidades son todas cofradías: «___C.P. Ferrol, C.P. Mugardos, C.P. Barallobre, (plan conxunto)___» 
+    1. Las entidades pueden ser mas heterogéneas: «___C.P Moaña, Cíes Artesanais, S.C.G., C.P. Redondela, C.P Vilaboa, (plan conxunto)___»
+    1. Cuando las cofradías están asociadas: «___Asociación de marisqueo a flote da ría de Vigo (plan conxunto)___»
+    1. Puede darse el caso que participe otra entidad ajena a la asociación de entidades: «___Asociación de marisqueo a flote ría de Vigo, C.P. Baiona, (plan conxunto)___»
+
+* A lo largo de los años encontraremos la presencia de entidades sobre las que aflora la conflictividad sociopolítica existente en la colectividad que aprovecha este recurso.
+
