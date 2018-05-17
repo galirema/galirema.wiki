@@ -7,7 +7,7 @@
 
 * La evolución del nivel de colaboración entre entidades puede ser un índice que mediría el asentamiento de este modelode gestión iniciado en 1992. 
 
-* El campo denominado __conjunto__ es un campo booleano (lógico) que solo admite la opción si/no __T__rue / __F__alse.
+* El campo denominado __conjunto__ es un campo booleano (lógico) que solo admite la opción si/no __T__rue o __F__alse.
 
 
  
