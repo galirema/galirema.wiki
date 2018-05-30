@@ -10,12 +10,12 @@
 	C) "_A pé, desde Embarcación_" [[(A pé; Embarcación;)|ModalidadCaptura#modalidad-c-a-p%C3%A9-desde-embarcaci%C3%B3n-a-p%C3%A9-embarcaci%C3%B3n]]  
 	D) "_Rastro de vieira ou volandeira_" [[(Rastro vieira;)|ModalidadCaptura#modalidad-d-rastro-de-vieira-ou-volandeira-rastro-vieira]]  
 	E) "_Endeño remolcado por popa_" [[(Endeño remolcado;)|ModalidadCaptura#modalidad-e-ende%C3%B1o-remolcado-por-popa-ende%C3%B1o-remolcado]]  
-	F) "_Mergullo Suministrado Aire desde Superficie_" (F: MSAS)  
-	G) "_Mergullo en Apnea_" (G: MA)  
-	H) "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie,_" (H: MA, MSAS,)  
-	I) "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie, Bicheiro (con mirafondos ou espello)_" (I: MA, MSAS, Bicheiro)  
-	J) "_A pé, Mergullo Suministrado Aire desde Superficie_" (J: A pie, MSAS)  
-	K) "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie, A pé_" (K: MA, MSAS, A pie)  
+	F) "_Mergullo Suministrado Aire desde Superficie_" [[(MSAS;)|ModalidadCaptura#modalidad-f-mergullo-suministrado-aire-desde-superficie-msas]]  
+	G) "_Mergullo en Apnea_" [[(MA)|ModalidadCaptura#modalidad-g-mergullo-en-apnea-ma]]  
+	H) "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie,_" [[(MA; MSAS;)|ModalidadCaptura#modalidad-h-mergullo-en-apnea-mergullo-suministrado-aire-desde-superficie-ma-msas]]  
+	I) "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie, Bicheiro (con mirafondos ou espello)_" [[(MA; MSAS; Bicheiro;)|ModalidadCaptura#modalidad-i-mergullo-en-apnea-mergullo-suministrado-aire-desde-superficie-bicheiro-con-mirafondos-ou-espello-ma-msas-bicheiro]]  
+	J) "_A pé, Mergullo Suministrado Aire desde Superficie_" [[(A pé; MSAS;)|ModalidadCaptura#modalidad-j-a-p%C3%A9-mergullo-suministrado-aire-desde-superficie-a-p%C3%A9-msas]]  
+	K) "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie, A pé_" [[(MA; MSAS; A pé;)|ModalidadCaptura#modalidad-k-mergullo-en-apnea-mergullo-suministrado-aire-desde-superficie-a-p%C3%A9-ma-msas-a-p%C3%A9]]  
 
 ![Planes por modalidad de captura 2018](https://lh3.googleusercontent.com/e6vOpC1rP9fYOsHhaaMyyC5fWv1rjZznrGts1qqi-5oxLOnDCydXgQpCrgygJlD3lLtySb10z3TSs_kRmzXdmBimEU9g6zqBpDQ0NGAzjaLfkai7IhWyf-ycl4BPUqDWCU9ZobedLR44vNJZJTrvJB6j55byanvsao_eHgmDf3tZzIWVjFUFrMu0WbnIqkWqVgqn2b26JIrchJN8evcZL5Ys4VKXnQQVbdXLg0wkGTitTAeoSRn6A9JDBMKxhpdOixCz3LgV3LDA11Visjs6M0O9yHA9ZHXAUx1tyhz8j3S1kOFOE5vOCW-SVhixxkpQcxij_a3AWP-Q7huRTmpdDs2kOgFYaVAyN4OjMljPILKSvx9TrATxSYiJn-fmzkQAfqBS1kgR05NMArO2b1PA35Tm_G1qhJ-BzLGSkfxuBJNHBd2pEED8dxgXPpIxe0YuQfMfMzfgHOvsx4CEori4e_HgD-jIXRAgCrPm1_eWixjWdGn30W14RZqcqYDdXPlSbPD8IhAGqt9tTIazpzCXhSPFz-FV0XxQzDCEih58x0UDEQjCRrdI_Z9ddyViTsJS8nU5auvu9OPzl6A1EXz60_yzBLoyBvzn1rQAP17iDi1Hh7mFuy9ElqJdQYdhVRUNteGUTa4vB_DdNEQgRmfu5gRuvOyLldX2=w600-h450-no "M04-00x. Plan General y Específicos 2018. Planes por modalidad de captura")
 
