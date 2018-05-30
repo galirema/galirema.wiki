@@ -9,7 +9,7 @@
 	B) "_Desde Embarcación_" [[(Embarcación;)|ModalidadCaptura#modalidad-b-desde-embarcaci%C3%B3n-embarcaci%C3%B3n]]  
 	C) "_A pé, desde Embarcación_" [[(A pé; Embarcación;)|ModalidadCaptura#modalidad-c-a-p%C3%A9-desde-embarcaci%C3%B3n-a-p%C3%A9-embarcaci%C3%B3n]]  
 	D) "_Rastro de vieira ou volandeira_" [[(Rastro vieira;)|ModalidadCaptura#modalidad-d-rastro-de-vieira-ou-volandeira-rastro-vieira]]  
-	E) "_Endeño remolcado por popa_" (E: Endeño)  
+	E) "_Endeño remolcado por popa_" [[(Endeño remolcado;)|ModalidadCaptura#modalidad-e-ende%C3%B1o-remolcado-por-popa-ende%C3%B1o-remolcado]]  
 	F) "_Mergullo Suministrado Aire desde Superficie_" (F: MSAS)  
 	G) "_Mergullo en Apnea_" (G: MA)  
 	H) "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie,_" (H: MA, MSAS,)  
