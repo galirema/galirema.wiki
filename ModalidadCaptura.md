@@ -35,6 +35,10 @@
 
 ### Modalidad A "_A pé_" (A pé;)
 
+* En esta modalidad es la que se realiza en el área mas accesible del recurso en la zona intermareal
+* Para la recogida de las especies se utilizan herramientas evolucionadas de la actividad agraria principalmente, se emplean botas y trajes impermeables que han ido evolucionando con el tiempo oque se han empleado en otras actividades realizadas en el medio acuático. Dependiendo en muchos casos de la capacidad de inversión del interesado.
+* Las especies objetivo de la captura son las que habitan en la zona sean infaunales o epifaunales
+* En los planes aprobados para el año 2018 esta modalidad se utilizo en el 40,2% de los casos
 ![M04-01.A.](https://lh3.googleusercontent.com/Hygv9M8E6LmIuBjcYLclG3VHmx7EtFxRykZni_kbDCmJsYHJ4RSenNmBjdSGR3Nei5qc23KNOZ1mRaxAKbRMDj2cGzfNGHH1cr9UkDOzrrxNJ0M1k2zHfWK8pqrkMdU5g23zJPgT2GlJLzs6G7Kz4Jifpz5DAMHj8KHQjGo19fj8UuVUuM_t2m-mTatNzd1Fxh_JBbPIqvgyhf3d538jJxml1tnJQtluVUYvm5jq6UVwjbkPxABshUMXoI2WW7nLAj5r9IuUcRz1haCs2msW0IDiNslqS4AGf-IzadYbPC7ZM7xIC79waiLUzLBFeNcdfZiUX6N9IUPJPJeJ9qk1iTogi61fXxCxeHLBkMX8vpgh-lxXUcRvXvW9leXUamzre5gWEWp0BAXgMjQxFP8fbMxu_DU3dZWzEPzj8zYdW94dUB4-rOJeEqKXu3QaCsTT3N3tMLVnoGnT_L3rvDIQEo5DQnWhptKW239_bWm2V82IJ_CqD3MW9P5bBVC2qY-ZqmkMf44loa38DAtW9bKiveuvBNTjPOWOcuGZ877Wm-tJK09v4Zr8rUDOrXoxvOUiyy6t52LoGQdjwCeAsj5iEHGIkDqgiGBIljnuLLCa4_s7ceUTRmneGOaPzjYOb8Kg_Yz54jbq6XXodybjElW1jgwpBmJDdA4Q=w739-h435-no "M04-01.A.ModalidadeXtplan2018GL")
 
 
