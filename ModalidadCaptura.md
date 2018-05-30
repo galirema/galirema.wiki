@@ -5,7 +5,7 @@
 
 * Las modalidades encontradas son las siguientes:
 
-	[[A) "_A pé_" (A pé;) | ModalidadCaptura#modalidad-a-a-p%C3%A9-a-p%C3%A9]]  
+	A) "_A pé_" [[(A pé;)|ModalidadCaptura#modalidad-a-a-p%C3%A9-a-p%C3%A9]]  
 	B) "_Desde Embarcación_" (B: Embarc.)  
 	C) "_A pé, desde Embarcación_" (C: A pie, embarc.)  
 	D) "_Rastro de vieira ou volandeira_" (D: Rastro vieira)  
