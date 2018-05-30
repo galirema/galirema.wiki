@@ -12,6 +12,7 @@ Esta wiki esta unida al repositorio __galirema__, su objetivo es recoger las ano
 1. [[Repositorio de Galirema | RepositorioGalirema]]
 1. [[Tipo de Plan | TipodePlan]]
 1. [[Entidad promotora | EntidadPromotora]]
+1. [[Modalidad de Captura|ModalidadCaptura]]
 
 
 
