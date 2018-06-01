@@ -59,6 +59,9 @@ mbarcación
 
 ### Modalidad C "_A pé, desde Embarcación_" (A pé; Embarcación;)  
 
+* Cuando en un plan se ponen dos modalidades o mas juntas como no podemos en principio evaluar el peso de cada una independiente, se trata como una modalidad distinta.  
+* El 9% de los planes de 2018 utilizó esta modalidad.
+
 ![M04-01.C.](https://lh3.googleusercontent.com/oa-D8iuLdqvdMvWWIKIiQ7VF_nDaZo52U03PXSTEy5BmWXuHDHz9nNNWGR2RCsEU02pZXpAZrPAZgp3nb0E7W6XRYBzU_21Yn6pXaoRBnBJx6ltGFtG5IvmzrllKTz1RqerIGdaV3PlEMg4jXsC6oPgBNpBiZ-zzzfeodHaoehL2abzaVTqdm3MkU1gEChhQnecfK2GFQyA6T8bqbA65VE5mrlgZljtQxFDWFvrbMs_HrJMeHE_SR8KfYTEuCSZXrCaHqS2nrrnlhaHbKcqLITyyGUuzIMH3XHNEhDd935GtDtQ8Urt_vpv8k17FfF7nJvE6aJsdjy8QXF9uIsEgS-EZ1hfhftmGjxPEEvKYiRH3aWOxWVca-J9L2NOVYe2TvZo8-fUwN7Avn80iqeRXjhGDmGxk4l5Qpr-pUgP7dKsyocY6BbzzMKzQCe30XrWj1L2MzI6Cb9FO58L53TpQkojcBpp6B2xZ6BuO5BPEo4cbT7flMjLmgYaUDijpQh2FGel4pKShplZBsRcGo0kOfIAuaX66G19spM2BtsQb-ohHhOdLZDtyOwVCMJkWmG3NafQdxuKcUy0PjQJXnl_A8CI7cTLvF9JXyneSvrDqoJC06hVHKNR3085f2E_k2CN78sAtewkhPI33pWblGvquzTN17MyPVvZN=w739-h435-no "M04-01.C.ModalidadeXtplan2018GL")
 
 [[Volver al inicio|ModalidadCaptura#modalidad-de-captura]]
@@ -66,12 +69,19 @@ mbarcación
 
 ### Modalidad D "_Rastro de vieira ou volandeira_" (Rastro vieira;)  
 
+* Es una modalidad de arrastre que utiliza el rastro de viera como arte de pesca, para utilizar artes de arrastre la embarcación necesita motores de una potencia grande.
+* Con este arte se capturan moluscos epifaunales que viven sobre fondos arenosos 
+* Las zonas de producción están situadas en la zona media y externa de la ría.  
+* El 2,1% de los planes de 2018 utiliza esta modalidad
+
 ![M04-01.D.](https://lh3.googleusercontent.com/yzgjjOwuGDsQZ0YeZQndkWmgV9_dJkQDELHw18gB0Ye4BPbt-R56G0hjiPo4t9eTOdwb7Gc-278pJhdZ1pczn7tTNdmyE40gCiL8eZFTljX25ak92Ln4NZ6NAg9EG-aU5gcexyQtY8Z-hglEFRDarW9-ALo7WnsEZF0DK4zMh97oM7D18oC2Bf5qVdLRYO15PckyWOpFBNkJctjw7LXRndyvmKWRSnyhV0OzxLRq999evD5RyaagbUc-09uBF5DHV2JtJeinc_PCGdB_OQZG_WnEd6nYosPDQOvzfbw1yOjGZNfqVFIcEzbUIwPy9PVukTFcaZBbsLOAbxPQ-BOJt5T9OeBMCrsTdQtfIqdhqTFOTwRdKHu0XJzDC5iWPvM_Et6KNNrS1leh9cJ2KBO6y6uN9jncEzU6nfae_HLSQaLPq44N9CBw13qOeMcslZ1GqC1TVujTg7kGjv5N0m_JCzslIz_NUduUauu6i556s_HTeytv2s24ZiuA5Q3yppGdBjKt0mT4J2NE71wvvOj4WWP0Fx0QyoS2dabRI1GNMr3XVEEfjrb3ujDYU8jus1SwYneqswnMCtNtuPOQ6XNkm7La6-TnxBmK48luLK2g804-vibPn8EjMl5eABsxQfUAS_zvghWHky7QxjWxsFsTgCbFW69S_KDc=w739-h435-no "M04-01.D.ModalidadeXtplan2018GL")
 
 [[Volver al inicio|ModalidadCaptura#modalidad-de-captura]]
 
 
 ### Modalidad E "_Endeño remolcado por popa_" (Endeño remolcado;)  
+
+*
 
 ![M04-01.E.](https://lh3.googleusercontent.com/KDLCmlH14KbM19ivJUIzA2BhjuqVhiCAZV5eFXdiwgwPB_W8mUdkIJxneanuWghIOllw-a_TeOLHBZ-sdNkVkhppP0xv3F2SIe4pnSMov1PKlCOZiTCv-NGBw_j3yEcIjOeJPRBm2X_ufXu5fXqT1eAAH0XFhweSGSU9TeDwmEQVlGa-8CYeDR6QOD12-CgNAG76U3r3Q3yuSZj3njCZslf9UvfIcA55p54tH3L4pgm8N7TYro_fnHTmm-h-qjTWfce7HbuaEJRzsLXAoXoc-pfPdtejaZfSEv3V8T-7Bjt4pFijPUiW95c6YoXsDubqkKCE5R5WMjOa1sxmGy4etrvnPI9O1CpOeFeng3aSENurc9RafTl5GFqdwL64SGw-xGKii61eR2Dc8hj-mHu-pl2yMMu2P_QibxggKVwBHPpkjnvagNvKv_Ty_LAe7I-V2KXbtq7qRkULxpegA8cnRHfdrhObrFZhQ2OQHxXqCwJ8eE6yNfJSyjmUSJtTy4nTY5i9G8jkKFG6g7iaSRk2SdtXKkH_Z_rI0Yo9CgOHMts_S_rd5LK-b5Y7ffifRgNuXR84pbRqBFjDfFnetfTYVXhyTy92OpIUx3Bxg2AwdGcS0ubLkbpMIq7y_mO_LupqmkO800vLeOf4oVwn1Wgz2A88QsWqbjHv=w739-h435-no "M04-01.E.ModalidadeXtplan2018GL")
 
