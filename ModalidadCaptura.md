@@ -46,6 +46,11 @@
 
 ### Modalidad B "_Desde Embarcación_" (Embarcación;)  
 
+* En el marisqueo tradicional esta modalidad es la que se empleaba para acceder a los recursos macroinfaunales ubicados en la zona sublitoral, la embarcación se utiliza como plataforma de trabajo y como medio de transporte de tierra a la zona de producción.
+mbarcación
+* En algunos casos la embarcación se utiliza solo como medio de transporte como en el caso de la captura de percebe.
+
+
 ![M04-01.B.](https://lh3.googleusercontent.com/GTrK1rbVyyYRELLJNnJQiN1NzLu8yoBagmvFV1oY8vCJvB-O1OJtL3omSvrbmrHlJja1XQBkRyyU1-y47aNac5X6Oarvrnlp1pMaja3kdN6R-1JHsU_sZUKIFZFv5vJ5ugMbSOozRF9aZvwb7gKKWKBCh7OVzJ0kHdhm3UI0hX7KSEk2kr2-2sb1_ZZIiXa5m0f2MkqXLyMcjLud3z4938JAiWrkUbVtjLGZRfskJ0BE6GJRlwulaeZzdLhVaVihpvFDPXfnP8LLD79DjSHNDl3r0HbaW1XfeqmdygI79f7FJQb4epzSHXEs3aCg_-YDgA6PlGtA3jo9Y2XxqY4_BAeXwnQUzFQMNCcrJnnFTldezh7a_boNmEtf0Orc2XP4QpsimXoW0f9VgQ6LSWC3PDbDzgTWxrIEt9bX-eb2PiUctRkPnBrjnNrGRtn5GGHm-QEwD3H0qOyCGJV6XphXuNX-uHjyKyKSfgtdbv3qTFZrI2KbeBVNYxfAIQheTQnLBpK3WRFcCOVck9lEk7oalXgRccjRSyDC1xvpqfN5t6UQJS76HZp2iGYo-7oRLEzAbcCI8irPVvSFJzG9gHgEVVOgjTmhGMQzV3iU_VXOPdtOwprFyAKspch_poiVuHHUmNWKNFYxa-qSi35YH1_WMmaBJvh5voIP=w739-h435-no "M04-01.B.ModalidadeXtplan2018GL")
 
 [[Volver al inicio|ModalidadCaptura#modalidad-de-captura]]
