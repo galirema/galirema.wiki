@@ -70,8 +70,8 @@ mbarcación
 ### Modalidad D "_Rastro de vieira ou volandeira_" (Rastro vieira;)  
 
 * Es una modalidad de arrastre que utiliza el rastro de viera como arte de pesca, para utilizar artes de arrastre la embarcación necesita motores de una potencia grande.
-* Con este arte se capturan moluscos epifaunales que viven sobre fondos arenosos 
-* Las zonas de producción están situadas en la zona media y externa de la ría.  
+* Con este arte se capturan moluscos epifaunales que viven sobre los fondos arenosos 
+* Las zonas de producción sumergidas que están situadas en la zona media y externa de la ría.  
 * El 2,1% de los planes de 2018 utiliza esta modalidad
 
 ![M04-01.D.](https://lh3.googleusercontent.com/yzgjjOwuGDsQZ0YeZQndkWmgV9_dJkQDELHw18gB0Ye4BPbt-R56G0hjiPo4t9eTOdwb7Gc-278pJhdZ1pczn7tTNdmyE40gCiL8eZFTljX25ak92Ln4NZ6NAg9EG-aU5gcexyQtY8Z-hglEFRDarW9-ALo7WnsEZF0DK4zMh97oM7D18oC2Bf5qVdLRYO15PckyWOpFBNkJctjw7LXRndyvmKWRSnyhV0OzxLRq999evD5RyaagbUc-09uBF5DHV2JtJeinc_PCGdB_OQZG_WnEd6nYosPDQOvzfbw1yOjGZNfqVFIcEzbUIwPy9PVukTFcaZBbsLOAbxPQ-BOJt5T9OeBMCrsTdQtfIqdhqTFOTwRdKHu0XJzDC5iWPvM_Et6KNNrS1leh9cJ2KBO6y6uN9jncEzU6nfae_HLSQaLPq44N9CBw13qOeMcslZ1GqC1TVujTg7kGjv5N0m_JCzslIz_NUduUauu6i556s_HTeytv2s24ZiuA5Q3yppGdBjKt0mT4J2NE71wvvOj4WWP0Fx0QyoS2dabRI1GNMr3XVEEfjrb3ujDYU8jus1SwYneqswnMCtNtuPOQ6XNkm7La6-TnxBmK48luLK2g804-vibPn8EjMl5eABsxQfUAS_zvghWHky7QxjWxsFsTgCbFW69S_KDc=w739-h435-no "M04-01.D.ModalidadeXtplan2018GL")
@@ -81,7 +81,9 @@ mbarcación
 
 ### Modalidad E "_Endeño remolcado por popa_" (Endeño remolcado;)  
 
-*
+* Modalidad de arrastre que utiliza el arte denominado _«endeño remolcado»_ los _«endeños»_ se adaptan a las especies que capturan almejas (los dientes del rastro son cortos para arrastrar en la capa superficial del substrato) o navajas (con dientes largos para capturar individuos que viven en las zonas mas profundas del sustrato).   
+* Las embarcaciones de arrastre necesitan motores de potencia elevada.
+* Este arte está permitido en el 0,9% de los planes de 2018. 
 
 ![M04-01.E.](https://lh3.googleusercontent.com/KDLCmlH14KbM19ivJUIzA2BhjuqVhiCAZV5eFXdiwgwPB_W8mUdkIJxneanuWghIOllw-a_TeOLHBZ-sdNkVkhppP0xv3F2SIe4pnSMov1PKlCOZiTCv-NGBw_j3yEcIjOeJPRBm2X_ufXu5fXqT1eAAH0XFhweSGSU9TeDwmEQVlGa-8CYeDR6QOD12-CgNAG76U3r3Q3yuSZj3njCZslf9UvfIcA55p54tH3L4pgm8N7TYro_fnHTmm-h-qjTWfce7HbuaEJRzsLXAoXoc-pfPdtejaZfSEv3V8T-7Bjt4pFijPUiW95c6YoXsDubqkKCE5R5WMjOa1sxmGy4etrvnPI9O1CpOeFeng3aSENurc9RafTl5GFqdwL64SGw-xGKii61eR2Dc8hj-mHu-pl2yMMu2P_QibxggKVwBHPpkjnvagNvKv_Ty_LAe7I-V2KXbtq7qRkULxpegA8cnRHfdrhObrFZhQ2OQHxXqCwJ8eE6yNfJSyjmUSJtTy4nTY5i9G8jkKFG6g7iaSRk2SdtXKkH_Z_rI0Yo9CgOHMts_S_rd5LK-b5Y7ffifRgNuXR84pbRqBFjDfFnetfTYVXhyTy92OpIUx3Bxg2AwdGcS0ubLkbpMIq7y_mO_LupqmkO800vLeOf4oVwn1Wgz2A88QsWqbjHv=w739-h435-no "M04-01.E.ModalidadeXtplan2018GL")
 
