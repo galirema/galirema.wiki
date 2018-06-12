@@ -7,7 +7,7 @@
 * __"entidad promotora"__ : Entidad o entidades que proponen el plan, es un campo de texto (_CHAR(100)_). [[Entidad promotora | EntidadPromotora]]
 * __"conjunto"__ : Es un campo booleano (True/False) indica si el plan esta promovido por una sola entidad o conjuntamente por varias entidades. [[Conjunto | IndividualConjunto]]
 * __"modalidad de captura"__ : es otra de las características señaladas en los planes. La referencia es muy genérica, dentro de cada modalidad de captura pueden emplearse una cierta variedad de métodos y útiles de captura. La combinación de modalidades de captura la consideramos como una modalidad nueva, ya que inicialmente no podemos ponderar el peso de cada una. [[ Modalidad de captura | ModalidadCaptura]]
-* __"especies objetivo del Plan"__
+* __"especies objetivo del Plan"__: Listado de las especies objetivo de captura del plan. Las especies están codificadas con el código de tres letras de la FAO seguido por la Unión Europea. [[Especies objetivo | EspeciesCaptura]] 
 * __"zona de Trabajo"__
 * __"días máximos de trabajo"__
 * __"época de Trabajo"__
