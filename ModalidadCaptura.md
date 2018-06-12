@@ -92,7 +92,8 @@ mbarcación
 
 ### Modalidad F "_Mergullo Suministrado Aire desde Superficie_" (MSAS;) 
 
-* El buceo (mergullo en galego) profesional fue regulado por la Xunta de Galicia por la Orden de 23 de abril de 1999[⁶], de la Consejería de Pesca, Marisqueo y Acuicultura,
+* El buceo (_«mergullo en galego»_) profesional fue regulado por la Xunta de Galicia por la Orden de 23 de abril de 1999[⁶], de la Consejería de Pesca, Marisqueo y Acuicultura.
+* La modalidad de buceo con suministro de aire desde la superficie exige una mayor inversión económica que la modalidad de apnea, y permite acceder a un recurso situado a mayor profundidad.
 
 ![M04-01.F.](https://lh3.googleusercontent.com/EYIpMC1OSas0mcndeIIa2FJylldhpBPaC722zvG4Rne6XxQugz9smIXaYdD-cUJcIxNeXQOfzk9vv21VmI4KmUk_2os9PsDSkd3NzAlygK_tPiUJ4qrZpeQxYsOXtgU4q9s25k0Q0_HgO_ATnBph08AG-yLx5UExGQprzx2tFnEmYVB-xsN_M74EJi_qIgzTHfyCJFyADtwNgu1GegWvAZb_-U8ayIVMZ2dPZ5Hbfrs8TsmfvJ6C9lJsOFfPbKY2dc0hxXT5eNlpahK9jS_iccpwxWcyQcy19ddxBssXbB5Fp9lNpCll59uz6EARNkqMrttQ-94DJUU39RZqSiqFtirVrnrKQpA36HwpCac6bG40Kd6TL3cDlpr0TMt4zXsIoT7kDtw0J6gT1PvYZ2DQgVIQhzN6Y-IUjmgMzU5JhLk4yFIuRqFoxSbOdp2GksXmQciCEJCg_XeAw5YfzCPyHQLbiQ5Nl187HWqWBZhbukpRTgO2R0FCxsajxvIq2hjKTuA1WjuJyW--IeK88UGAEg2iqgFIS1eQvt8aS8h5Y1F6YrnpNK44eT550lBifI-tpq5Xnx_HGUMY04U8pmE3GNV0_2Q6seVkp_WvNAqYxqRH63aHM3qulO3pWjGZwAOLGSj6uZEfZoBSi-JT294J20L3PMg1Zdeb=w739-h435-no "M04-01.F.ModalidadeXtplan2018GL")
 
@@ -100,7 +101,10 @@ mbarcación
 [[Volver al inicio|ModalidadCaptura#modalidad-de-captura]]
 
 
-### Modalidad G "_Mergullo en Apnea_" (MA)  
+### Modalidad G "_Mergullo en Apnea_" (MA) 
+
+* La modalidad de buceo en apnea permite acceder solo a recursos sumergidos que se encuentran en una profundidad reducida.  
+* Por esta razón los planes de solénidos son los principalmente se utiliza esta modalidad.
 
 ![M04-01.G.](https://lh3.googleusercontent.com/NAJir76E7VUNXugakYHNWFiSXum8bZGrIP9aDgeyNPfxtZcEcQeFoVKaJ5WXrRXILPWfbNVFmMiTBkiWEleFl6_RV9IaV3XkKAYM2vWMKHZX-BXETzsRJjnc7RRzTdADalS-wnHf-PnvCZqepzZWEfOzhT12i4TVPzm04ZcvRqvTFsUUowxv6P-yxyiNDFAXcWObfeiyFoHmfDmdtsyifWR1Uu5pljgveg3E8gCHahuHkmX-o8_8TxdkHZJG_mV7pomjObdGSqe5jh7HdsODrKXc6P1n0puSihNLFLr6zSUs89SWFtdsJrJHgfyBisMbT0cUxneP6YKwuk_QaE64OpXjmLkoF-pJQYJZ60xvBmBQNcgYE3bvDM4HuL-37xWZAKdu_5F5qYEXPfGV4XGB3bduBY1Q7V2Oec-7TDN2yOkiLRAUA9i7f1fXYXuqrSIA-lRom7nAc60iG1cretjRIWHNWaSSt5LwLmBWMmRED7mLHrsdQBPThslw_Pd_0kWpUVDJq5I-jFgbs1hvjhLFxr9AYsc0c8d6oZfV9GHIF5xeI_kAb7b5vgFj-L3bnNBQdqceo7JA6u88fqY3Gnt7tfUtxc5Pk6-5TyqB9WQZSmHPYOSYlBtDZDxpWxopGtha1pIKudLtUineWUx-n7cqTtLT-64YnnMU=w739-h435-no "M04-01.G.ModalidadeXtplan2018GL")
 
@@ -109,6 +113,8 @@ mbarcación
 
 ### Modalidad H "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie,_" (MA; MSAS;) 
 
+*
+
 ![M04-01.H.](https://lh3.googleusercontent.com/hP8KIi2ZWe2z-0TXaF6lwSH7Awd3ST5Q27-uI_QLit-yjLXnJBijZ4VXcMAD0HGdqeRAM65WXsJCeb9Ogn0iqpjzuPBCoKT9Enho3fdAcwOzThb5pptYgwhKKX5yj7BQ3W72zrLhJWikUnOfAwW9u8w6XUv3eQLJ-Rhq6q9cpZrra4OEox2ir08Cs7HLacXwkvImE9mdgd21Xmg2C4sJYzqu0ecaSggf6YSJ0-ly8_lVs7tTfwlSa79cargPN-tmnln2my0K1uQeP5qdqGWiGfCkzdzjs4H0PVy6vd6ut_DUCTZoqcgtmhQmSOyRG2vi7nwlQUzYUwCcpB97YuHuzf9AEQlxZqx5CloD5dMlVHIDArezb_adrLxCZa593CD1g2dJRrw7p6gRz7Bf_n8h4T9vmHxU_TbQf95vunTr9GmGz4jUUtbo8GowwQ3diCrY0nWBK-FqJtpPAXBRzJZw80JJDasNeSV24_Xy8oGaipPhPCN86wzeo-5DJ88kbYUEAO8a-kDhHAkqEgykA5dokDUZ7aYFbPB_PCLrBjyIVerZd6bgmNsZN_peAY1ikii_QPp91FSDn9ucBAoIrB1sSTEEo-KlxBY7NKJvCiW-b3dPifs-NAaaPo_c6gEpwUJXilV1NqWvfmk6mta4pX2mdVUiIcEw1Zei=w739-h435-no "M04-01.H.ModalidadeXtplan2018GL")
 
 
@@ -116,6 +122,8 @@ mbarcación
 
 
 ### Modalidad I "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie, Bicheiro (con mirafondos ou espello)_" (MA; MSAS; Bicheiro;)
+
+* 
 
 ![M04-01.I.](https://lh3.googleusercontent.com/TDkxEoY54cfjxhIp9rMLTuZBQfMnmOQ-JO2vMxQkfzp07obDVZNzymmC-Qx_zzRKDIJCVmkzyeYCPvc5-RRRPNumjxH5qgThiLqHzLqafRYGJhbU4wfYB3kb5S8Lot5_ZLJtMvpbwD9MpuRNK_EYz5G3zrGaWU9GZHjK3mTB0qJwiWpRD903XU1KAyvTSWVjvVgBk--tVLS_Vsf8EyyphMOSGAtid5HcXhow5WlFNumjL0DAQ4mFXSWPyvVW-Jixhacgpkl-1nRXnFFq0U3E4U6GHJvt53YHj-bb0yFlAdBvW4CJ9wRerP9fzpQBMTGxpCck8CoXOxmLDxtHmTmtLhWifGlkluYuAl-TLRhbhKPwsaWkqLHQocAGJdEljVOn9j-GkkHx0BZdf1QQmKN_R9o72aFgcjHjOAk840sEOvVB4yHT3PF5d5_RrhOKboKuHokwRCPKOYEwpIPmREJC6e1Fa7zLJPKbugaO4YuppiewKdub27GWK9knk54wJYNVE-PNX7LFhzny73cjqGLYA74CK-InL3L0lyzlSFDcAQti3qPtUCr1UD-sJUXIvtGKOKXbkraAyT9M6yWhaOodSd8CYR49_PwSuFHf5JHbli5beD5Q0_7W1MPWnPnepbGx_buH7ecVp4vwKtomvrEC-tgVk6C9KA0I=w739-h435-no "M04-01.I.ModalidadeXtplan2018GL")
 
