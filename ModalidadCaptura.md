@@ -92,6 +92,8 @@ mbarcación
 
 ### Modalidad F "_Mergullo Suministrado Aire desde Superficie_" (MSAS;) 
 
+* El buceo (mergullo en galego) profesional fue regulado por la Xunta de Galicia por la Orden de 23 de abril de 1999[⁶], de la Consejería de Pesca, Marisqueo y Acuicultura,
+
 ![M04-01.F.](https://lh3.googleusercontent.com/EYIpMC1OSas0mcndeIIa2FJylldhpBPaC722zvG4Rne6XxQugz9smIXaYdD-cUJcIxNeXQOfzk9vv21VmI4KmUk_2os9PsDSkd3NzAlygK_tPiUJ4qrZpeQxYsOXtgU4q9s25k0Q0_HgO_ATnBph08AG-yLx5UExGQprzx2tFnEmYVB-xsN_M74EJi_qIgzTHfyCJFyADtwNgu1GegWvAZb_-U8ayIVMZ2dPZ5Hbfrs8TsmfvJ6C9lJsOFfPbKY2dc0hxXT5eNlpahK9jS_iccpwxWcyQcy19ddxBssXbB5Fp9lNpCll59uz6EARNkqMrttQ-94DJUU39RZqSiqFtirVrnrKQpA36HwpCac6bG40Kd6TL3cDlpr0TMt4zXsIoT7kDtw0J6gT1PvYZ2DQgVIQhzN6Y-IUjmgMzU5JhLk4yFIuRqFoxSbOdp2GksXmQciCEJCg_XeAw5YfzCPyHQLbiQ5Nl187HWqWBZhbukpRTgO2R0FCxsajxvIq2hjKTuA1WjuJyW--IeK88UGAEg2iqgFIS1eQvt8aS8h5Y1F6YrnpNK44eT550lBifI-tpq5Xnx_HGUMY04U8pmE3GNV0_2Q6seVkp_WvNAqYxqRH63aHM3qulO3pWjGZwAOLGSj6uZEfZoBSi-JT294J20L3PMg1Zdeb=w739-h435-no "M04-01.F.ModalidadeXtplan2018GL")
 
 
@@ -139,3 +141,4 @@ mbarcación
 [[Volver al inicio|ModalidadCaptura#modalidad-de-captura]]
 
  
+ [⁶]: http://www.xunta.es/dog/Publicados/1999/19990512/Anuncio87BA_es.html
