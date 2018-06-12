@@ -113,7 +113,7 @@ mbarcación
 
 ### Modalidad H "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie,_" (MA; MSAS;) 
 
-*
+* Esta modalidad muestra todos los tipos de planes en los que el buceo es dominante en la actualidad.
 
 ![M04-01.H.](https://lh3.googleusercontent.com/hP8KIi2ZWe2z-0TXaF6lwSH7Awd3ST5Q27-uI_QLit-yjLXnJBijZ4VXcMAD0HGdqeRAM65WXsJCeb9Ogn0iqpjzuPBCoKT9Enho3fdAcwOzThb5pptYgwhKKX5yj7BQ3W72zrLhJWikUnOfAwW9u8w6XUv3eQLJ-Rhq6q9cpZrra4OEox2ir08Cs7HLacXwkvImE9mdgd21Xmg2C4sJYzqu0ecaSggf6YSJ0-ly8_lVs7tTfwlSa79cargPN-tmnln2my0K1uQeP5qdqGWiGfCkzdzjs4H0PVy6vd6ut_DUCTZoqcgtmhQmSOyRG2vi7nwlQUzYUwCcpB97YuHuzf9AEQlxZqx5CloD5dMlVHIDArezb_adrLxCZa593CD1g2dJRrw7p6gRz7Bf_n8h4T9vmHxU_TbQf95vunTr9GmGz4jUUtbo8GowwQ3diCrY0nWBK-FqJtpPAXBRzJZw80JJDasNeSV24_Xy8oGaipPhPCN86wzeo-5DJ88kbYUEAO8a-kDhHAkqEgykA5dokDUZ7aYFbPB_PCLrBjyIVerZd6bgmNsZN_peAY1ikii_QPp91FSDn9ucBAoIrB1sSTEEo-KlxBY7NKJvCiW-b3dPifs-NAaaPo_c6gEpwUJXilV1NqWvfmk6mta4pX2mdVUiIcEw1Zei=w739-h435-no "M04-01.H.ModalidadeXtplan2018GL")
 
@@ -123,7 +123,7 @@ mbarcación
 
 ### Modalidad I "_Mergullo en Apnea, Mergullo Suministrado Aire desde Superficie, Bicheiro (con mirafondos ou espello)_" (MA; MSAS; Bicheiro;)
 
-* 
+* Estos tipos de modalidades conjuntas (I, J, y K) están ligadas a condiciones socioeconómicas concretas por eso aparecen en tan pocos casos. 
 
 ![M04-01.I.](https://lh3.googleusercontent.com/TDkxEoY54cfjxhIp9rMLTuZBQfMnmOQ-JO2vMxQkfzp07obDVZNzymmC-Qx_zzRKDIJCVmkzyeYCPvc5-RRRPNumjxH5qgThiLqHzLqafRYGJhbU4wfYB3kb5S8Lot5_ZLJtMvpbwD9MpuRNK_EYz5G3zrGaWU9GZHjK3mTB0qJwiWpRD903XU1KAyvTSWVjvVgBk--tVLS_Vsf8EyyphMOSGAtid5HcXhow5WlFNumjL0DAQ4mFXSWPyvVW-Jixhacgpkl-1nRXnFFq0U3E4U6GHJvt53YHj-bb0yFlAdBvW4CJ9wRerP9fzpQBMTGxpCck8CoXOxmLDxtHmTmtLhWifGlkluYuAl-TLRhbhKPwsaWkqLHQocAGJdEljVOn9j-GkkHx0BZdf1QQmKN_R9o72aFgcjHjOAk840sEOvVB4yHT3PF5d5_RrhOKboKuHokwRCPKOYEwpIPmREJC6e1Fa7zLJPKbugaO4YuppiewKdub27GWK9knk54wJYNVE-PNX7LFhzny73cjqGLYA74CK-InL3L0lyzlSFDcAQti3qPtUCr1UD-sJUXIvtGKOKXbkraAyT9M6yWhaOodSd8CYR49_PwSuFHf5JHbli5beD5Q0_7W1MPWnPnepbGx_buH7ecVp4vwKtomvrEC-tgVk6C9KA0I=w739-h435-no "M04-01.I.ModalidadeXtplan2018GL")
 
