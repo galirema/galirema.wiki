@@ -22,4 +22,4 @@
 
 1. __"zonas de trabajo detallada"__ [[Subzonas de Captura|SubzonasCaptura]]
 
-1. __"ide plan explotación"__ [[Código de identificación del plan de explotación|IdePlanExplotacion]]
+1. __"ide plan explotación"__ [[Código de identificación del plan anual de explotación|IdePlanExplotacion]]
