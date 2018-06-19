@@ -18,8 +18,8 @@
 
 1. __"época de Trabajo"__: Meses en los que se desarrollarán los días de captura. [[Época probable de Trabajo|EpocaCaptura]]
 
-1. __"puntos de control"__ [[Puntos de Control|PuntosControl]]
+1. __"puntos de control"__: Lugares donde se realiza los trabajos de control de la captura. [[Puntos de Control|PuntosControl]]
 
-1. __"zonas de trabajo detallada"__ [[Subzonas de Captura|SubzonasCaptura]]
+1. __"zonas de trabajo detallada"__: Descripción ampliada de las zona donde se realizará la captura que será regida por las normas del plan de explotación, también incluye el campo «CODIGO» de los metadatos del GIS __SIGREMAR__.  [[Subzonas de Captura|SubzonasCaptura]]
 
-1. __"ide plan explotación"__ [[Código de identificación del plan anual de explotación|IdePlanExplotacion]]
+1. __"ide plan explotación"__: Identificador único generado por el proyecto _Galirema_ para cada plan anual de explotación y así diferenciarlo de los demás. [[Código de identificación del plan anual de explotación|IdePlanExplotacion]]
