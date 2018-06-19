@@ -1,4 +1,9 @@
-# Entidad Promotora
+
+## Repositorio de Galirema
+
+<- [[Volver al indice de la estructura de datos|RepositorioGalirema]]
+
+# Entidad Promotora (2)
 
 * Este campo contiene la entidad que promueve el plan anual de explotación.
 * En la mayor parte de los casos el plan está propuesto por una sola entidad, pero en un 15% de los casos los planes son propuestos por varias organizaciones, en este caso cada entidad esta separada por comas terminando el texto con el enunciado «(_plan conxunto_)»
