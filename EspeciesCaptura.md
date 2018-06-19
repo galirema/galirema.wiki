@@ -1,4 +1,9 @@
-# Especies Objetivo de captura
+
+## Repositorio de Galirema
+
+<- [[Volver al indice de la estructura de datos|RepositorioGalirema]]
+
+# Especies Objetivo de captura (5)
 
 * Este campo recoge la lista de las especies que son objetivo de captura en el Plan de Explotación.
 * La lista tiene un formato csv (separado por comas).
