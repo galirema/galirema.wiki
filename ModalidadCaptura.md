@@ -1,4 +1,9 @@
-# Modalidad de captura
+
+## Repositorio de Galirema
+
+<- [[Volver al indice de la estructura de datos|RepositorioGalirema]]
+
+# Modalidad de captura (4)
 
 * Los planes anuales están propuesto para una o varias modalidades de captura, y no esta permitido utilizar otra modalidad de captura que la definida en el plan.
 * La referencia de la modalidad que se hace en la normativa del Plan general de explotación marisquera de Galicia es en algunos casos muy genérica, en cuanto a los medios y útiles utilizados, y en otros casos es muy específica.
