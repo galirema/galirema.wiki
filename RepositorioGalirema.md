@@ -14,7 +14,7 @@
 
 1. __"zona de Trabajo"__ [[Zona de Trabajo|ZonaTrabajo]]
 
-1. __"días máximos de trabajo"__ [[Días máximos de Captura|DiasMaxCaptura]
+1. __"días máximos de trabajo"__ [[Días máximos de Captura|DiasMaxCaptura]]
 
 1. __"época de Trabajo"__ [[Época probable de Trabajo|EpocaCaptura]]
 
