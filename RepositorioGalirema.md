@@ -12,11 +12,11 @@
 
 1. __"especies objetivo del Plan"__: Listado de las especies objetivo de captura del plan. Las especies están codificadas con el código de tres letras de la FAO seguido por la Unión Europea. [[Especies objetivo | EspeciesCaptura]] 
 
-1. __"zona de Trabajo"__ [[Zona de Trabajo|ZonaTrabajo]]
+1. __"zona de Trabajo"__: Enunciado resumido de la zona donde son validas las normas de explotación. [[Zona de Trabajo|ZonaTrabajo]]
 
-1. __"días máximos de trabajo"__ [[Días máximos de Captura|DiasMaxCaptura]]
+1. __"días máximos de trabajo"__: Numero máximo de días de captura permitidos por el plan de explotación.  [[Días máximos de Captura|DiasMaxCaptura]]
 
-1. __"época de Trabajo"__ [[Época probable de Trabajo|EpocaCaptura]]
+1. __"época de Trabajo"__: Meses en los que se desarrollarán los días de captura. [[Época probable de Trabajo|EpocaCaptura]]
 
 1. __"puntos de control"__ [[Puntos de Control|PuntosControl]]
 
