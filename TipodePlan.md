@@ -1,4 +1,9 @@
-# Tipo de Plan
+
+## Repositorio de Galirema
+
+<- [[Volver al indice de la estructura de datos|RepositorioGalirema]]
+
+# Tipo de Plan (1)
 
 * La normativa creadora de los planes de gestión diferencia varios tipos de planes de explotación que pueden presentar las distintas entidades para gestionar el aprovechamiento de las especies con interés comercial.
 Estos tipos de planes son los siguientes:
