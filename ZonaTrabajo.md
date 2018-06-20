@@ -21,11 +21,9 @@ No utilizamos nunca las comillas __"__ porque en el formato CSV es un carácter 
 En estos planes hay una información ampliada de sobre la zona explotada con la normativa de un plan anual.  
 Esta información esta recogida en el campo: [[Zonas de captura detallada (10)|SubzonasCaptura]].
 
-* En el proyecto Galirema las zonas produción identificadas (__ZPI__) y gestionadas por una misma normativa la denominamos _«Áreas de Xestión Unificada»_ (__AXU__).  
-Los trabajos de identificación, homologación y codificación se están llevando a cabo con la información de los años _2008_, _2014_, _2015_, _2016_ y _2017_.  
-Los resultados provisionales puedes seguirlos en las [notas del proyecto «Galirema»](https://galirema.github.io/galirema-notas/en/#!pages/indicesZonasProduccion.md)
+* En el proyecto Galirema a las zonas produción identificadas (__ZPI__), en el Sistema de Información Geográfica [SIGREMAR](https://goo.gl/glKrkM),  y gestionadas por una misma normativa la denominamos _«Áreas de Xestión Unificada»_ (__AXU__).  
+Los trabajos de identificación, homologación y codificación se están llevando a cabo con la información de los años _2008_, _2014_, _2015_, _2016_ y _2017_.
 
-
-
+* Los resultados provisionales puedes seguirlos en las [notas del proyecto «Galirema»](https://galirema.github.io/galirema-notas/en/#!pages/indicesZonasProduccion.md) 
  
 
