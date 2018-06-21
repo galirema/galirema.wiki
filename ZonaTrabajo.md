@@ -25,5 +25,8 @@ Esta información esta recogida en el campo: [[Zonas de captura detallada (10)|S
 Los trabajos de identificación, homologación y codificación se están llevando a cabo con la información de los años _2008_, _2014_, _2015_, _2016_ y _2017_.
 
 * Los resultados provisionales puedes seguirlos en las [notas del proyecto «Galirema»](https://galirema.github.io/galirema-notas/en/#!pages/indicesZonasProduccion.md) 
+
+* Los datos de las zonas de producción de forma detallada son públicos desde 2008 desde 1992 a 2007 solo son públicos las referencias a la zona de trabajo en la orden que aprueba las normas de explotación.
+
  
 
