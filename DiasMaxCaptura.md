@@ -13,4 +13,6 @@
      * para distintas zonas de producción reguladas por ese plan __«Parrote: 40,; Valiña-Oza: 35,;»__
 
 * Como referencia en el año 2018 con un total de 365 días los días laborables aptos para la captura es de 252 días. (69,04% del año son laborables excluidos los festivos locales).
+
+* La información de este campo se complementa con la del campo [[época de captura|EpocaCaptura]] 
  
