@@ -5,3 +5,8 @@
 
 # Época probable de captura (8)
 
+* En este campo se recoge la distribución de las jornadas a lo largo del año.
+
+* La información se expresa en meses.
+
+* El formato de la información se presenta nombrando cada mes «__xaneiro,__» o el periodo «__de xaneiro a decembro,__»
