@@ -11,3 +11,6 @@
      * para las distintas especies objetivo, __«192,; RAE, EQI,: 30,; PEE,: 30,;»__
      * o para las modalidades de captura cuando las haya __«A pé: 55, Embarcación: 50,»__
      * para distintas zonas de producción reguladas por ese plan __«Parrote: 40,; Valiña-Oza: 35,;»__
+
+* Como referencia en el año 2018 con un total de 365 días los días laborables aptos para la captura es de 252 días. (69,04% del año son laborables excluidos los festivos locales).
+ 
