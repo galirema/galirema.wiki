@@ -5,3 +5,9 @@
 
 # Días máximo de captura (7)
 
+* El número de días máximos de captura es una referencia sobre la intensidad de la actividad humana de aprovechamiento sobre el recurso a lo largo de un año.
+
+* El formato mas corriente es un dato numerico. Pero en algunos casos la información esta matizada pues los días máximos de captura son diferentes:
+     * para las distintas especies objetivo, __«192,; RAE, EQI,: 30,; PEE,: 30,;»__
+     * o para las modalidades de captura cuando las haya __«A pé: 55, Embarcación: 50,»__
+     * para distintas zonas de producción reguladas por ese plan __«Parrote: 40,; Valiña-Oza: 35,;»__
