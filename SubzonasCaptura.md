@@ -21,5 +21,9 @@ Por otro lado en las fichas del 2018 está incorporando los códigos de identifi
 Para diferenciarla como utilizamos la coma __«,»__ para separar los datos utilizamos otros signos como __«; : ()»__ para distinguirlas.  
 No utilizamos nunca las __comillas "__ porque en el formato CSV es un carácter significativo ya que delimita los campos de texto que pueden incluir una coma que tiene sentido gramatical y que no separa datos.
 
-*
+* En el proyecto Galirema a las zonas produción identificadas (__ZPI__), en el Sistema de Información Geográfica [SIGREMAR](https://goo.gl/glKrkM),  y gestionadas por una misma normativa la denominamos _«Áreas de Xestión Unificada»_ (__AXU__).  
+Los trabajos de identificación, homologación y codificación se están llevando a cabo con la información de los años _2008_, _2014_, _2015_, _2016_ y _2017_.
+
+* Los resultados provisionales puedes seguirlos en las [notas del proyecto «Galirema»](https://galirema.github.io/galirema-notas/en/#!pages/indicesZonasProduccion.md) 
+
 
