@@ -15,5 +15,11 @@
 Esta inestabilidad parece que ha sido superada en los últimos años.  
 Por otro lado en las fichas del 2018 está incorporando los códigos de identificación de las zonas de producción identificada. Por lo que podemos pasar a la fase más analítica de esta información. 
 
+* Utilizamos el formato CSV para presentar los datos de esta información.
 
+* Esta es una información compleja pues ademas de los datos puede contener otras informaciones complementarias dependiendo del autor de la ficha.  
+Para diferenciarla como utilizamos la coma __«,»__ para separar los datos utilizamos otros signos como __«; : ()»__ para distinguirlas.  
+No utilizamos nunca las __comillas "__ porque en el formato CSV es un carácter significativo ya que delimita los campos de texto que pueden incluir una coma que tiene sentido gramatical y que no separa datos.
+
+*
 
