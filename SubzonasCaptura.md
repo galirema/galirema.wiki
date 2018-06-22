@@ -11,3 +11,9 @@
 
 * Esta es la información que recogemos en este campo. Pues nos permite cruzarla con las zonas de producción identificadas de Sistema de Información Geográfica  [SIGREMAR](https://goo.gl/glKrkM).
 
+* La relación entre las Subzonas y el Sigremar ha sido unos de los trabajos realizados por el proyecto __Galirema__ pero el __Sigremar__ estaba en una fase evolutiva que hacia que su información fuera bastante inestable.  
+Esta inestabilidad parece que ha sido superada en los últimos años.  
+Por otro lado en las fichas del 2018 está incorporando los códigos de identificación de las zonas de producción identificada. Por lo que podemos pasar a la fase más analítica de esta información. 
+
+
+
