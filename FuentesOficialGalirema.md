@@ -12,10 +12,10 @@
 
 |Fuentes|Planificación|Recurso|Resultados|
 |:------|:-----------:|:-----:|:--------:|
-[[DOG | DiarioOficialGalicia]]|Si|Si|no
-[[Pesca de Galicia | PescaDeGalicia]]|Si|Si|Si
-[[INTECMAR | InstitutoTecnologicoMedioMariño]]|no|Si|no
-[[SIGREMAR | SigRecursosMariños]]|no|Si|no
+[[DOG|DiarioOficialGalicia]]|Si|Si|no
+[[Pesca de Galicia|PescaDeGalicia]]|Si|Si|Si
+[[INTECMAR|InstitutoTecnologicoMedioMariño]]|no|Si|no
+[[SIGREMAR|SigRecursosMariños]]|no|Si|no
 
 
 ## Otras fuentes complementarias
