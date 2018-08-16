@@ -13,9 +13,9 @@
 |Fuentes|Planificación|Recurso|Resultados|
 |:------|:-----------:|:-----:|:--------:|
 [DOG](https://github.com/galirema/galirema/wiki/DiarioOficialGalicia)|Si|Si|no
-[[Pesca de Galicia|PescaDeGalicia]]|Si|Si|Si
-[[INTECMAR|InstitutoTecnologicoMedioMariño]]|no|Si|no
-[[SIGREMAR|SigRecursosMariños]]|no|Si|no
+[Pesca de Galicia](https://github.com/galirema/galirema/wiki/PescaDeGalicia)|Si|Si|Si
+INTECMAR|no|Si|no
+SIGREMAR|no|Si|no
 
 
 ## Otras fuentes complementarias
