@@ -12,7 +12,7 @@
 
 |Fuentes|Planificación|Recurso|Resultados|
 |:------|:-----------:|:-----:|:--------:|
-[[DOG|DiarioOficialGalicia]]|Si|Si|no
+[DOG](https://github.com/galirema/galirema/wiki/DiarioOficialGalicia)|Si|Si|no
 [[Pesca de Galicia|PescaDeGalicia]]|Si|Si|Si
 [[INTECMAR|InstitutoTecnologicoMedioMariño]]|no|Si|no
 [[SIGREMAR|SigRecursosMariños]]|no|Si|no
