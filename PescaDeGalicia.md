@@ -24,7 +24,7 @@
 	+ Alternancia de artes
 	+ Expedición telemática de documentos
 	+ Envío de notas de venda
-	+ __Plans de explotación__
+	+ __[Plans de explotación](https://www.pescadegalicia.gal/PlanesExp/index.htm)__
 	+ __Reservas mariñas de interese pesqueiro__
 + [Acuicultura](http://www.pescadegalicia.gal/gl/acuicultura)
 	+ Envío de notas de venda
